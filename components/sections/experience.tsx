@@ -35,7 +35,7 @@ const STEPS: Step[] = [
     colorTheme: "mono",
   },
   {
-    date: "Apr - Sep 2026",
+    date: "Apr - Nov 2026",
     title: "Graphic Designer",
     place: "Colour Vibrations",
     href: "https://colourvibrations.in/",

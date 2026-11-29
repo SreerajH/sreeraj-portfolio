@@ -81,7 +81,7 @@ export function Footer() {
       </div>
       <div className="border-t border-border-hair">
         <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-6 py-4 text-[0.7rem] uppercase tracking-[0.15em] text-text-dim">
-          <p>Last updated October 2026</p>
+          <p>Last updated November 2026</p>
           <HomeLink className="nav-link inline-flex items-center gap-1.5 text-text-muted hover:text-text">
             Back to top
             <ArrowUp className="h-3 w-3" />
