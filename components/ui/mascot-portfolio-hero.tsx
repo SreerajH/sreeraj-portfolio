@@ -370,10 +370,23 @@ const CSS = `
 }
 }
 
-/* Phones: tall enough that the character sits under the buttons, not behind them. */
+/* Phones: the hero is exactly one screen. Text sits from the top with some
+   air, and the character fills whatever height is left under the buttons,
+   so it is always whole and never pushed below the fold. A floor keeps it
+   from shrinking to nothing on very short screens. */
 @media (max-width:767.98px) and (orientation:portrait){
-.mph-root{min-height:calc(100vw * 1.75 + 100px)!important;}
-.mph-char{left:22%;width:56%;}
+.mph-root{min-height:calc(100vw * 0.79 + 64px + 230px)!important;}
+.mph-eyebrow{top:7cqw;}
+.mph-h1{top:calc(7cqw + 64px);}
+.mph-curl{top:calc(20cqw + 64px);}
+.mph-sub{top:calc(48cqw + 64px);}
+.mph-foot{top:calc(79cqw + 64px);}
+.mph-char{--mh:min(calc(100cqh - 79cqw - 64px - 90px),96cqw);height:var(--mh);width:calc(var(--mh) * 0.8333);left:calc(50% - var(--mh) * 0.41667);bottom:0;}
+}
+/* Under 350px the two buttons stack, so leave room for a second row. */
+@media (max-width:349.98px) and (orientation:portrait){
+.mph-root{min-height:calc(100vw * 0.79 + 64px + 290px)!important;}
+.mph-char{--mh:min(calc(100cqh - 79cqw - 64px - 150px),96cqw);}
 }
 
 @media (prefers-reduced-motion: reduce){

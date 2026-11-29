@@ -44,7 +44,7 @@ export function Hero() {
           <>
             <SectionLink
               id="case-studies"
-              className="group inline-flex min-h-11 items-center gap-2 rounded-full bg-accent px-6 py-3 text-sm font-semibold text-[#0A0A0A] transition-colors hover:bg-text"
+              className="group inline-flex min-h-11 items-center gap-2 rounded-full bg-accent px-5 py-3 sm:px-6 text-sm font-semibold text-[#0A0A0A] transition-colors hover:bg-text"
             >
               <span className="sm:hidden">Case studies</span>
               <span className="hidden sm:inline">See the case studies</span>
@@ -52,7 +52,7 @@ export function Hero() {
             </SectionLink>
             <SectionLink
               id="hire"
-              className="inline-flex min-h-11 items-center rounded-full border border-accent px-5 py-2.5 text-sm font-semibold text-accent transition-colors hover:bg-accent hover:text-[#0A0A0A]"
+              className="inline-flex min-h-11 items-center rounded-full border border-accent px-4 py-2.5 sm:px-5 text-sm font-semibold text-accent transition-colors hover:bg-accent hover:text-[#0A0A0A]"
             >
               Resume &amp; links
             </SectionLink>
