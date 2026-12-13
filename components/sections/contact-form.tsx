@@ -4,7 +4,7 @@ import { useState, type CSSProperties, type FormEvent } from "react";
 import { ArrowRight, Check, Loader2 } from "lucide-react";
 import { cn } from "@/lib/utils";
 
-const EMAIL = "hsreeraj4@gmail.com";
+const EMAIL = "sreerajh52@gmail.com";
 /** Web3Forms access key. Without it the form falls back to the visitor's mail app. */
 const WEB3FORMS_KEY = process.env.NEXT_PUBLIC_WEB3FORMS_KEY;
 

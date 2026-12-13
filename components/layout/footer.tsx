@@ -22,7 +22,7 @@ const SOCIAL = [
     icon: GithubIcon,
   },
   {
-    href: "mailto:hsreeraj4@gmail.com",
+    href: "mailto:sreerajh52@gmail.com",
     label: "Email",
     icon: Mail,
   },
